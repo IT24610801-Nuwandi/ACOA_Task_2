@@ -1,0 +1,4 @@
+Scenario,Time_s,Penalty_%
+False Sharing,0.1661,54.6
+True Sharing,0.7658,612.8
+Cache-Aligned,0.1074,0.0

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480">
+  <rect width="760" height="480" fill="#ffffff"/>
+  <line x1="90" y1="410.0" x2="550" y2="410.0" stroke="#e8e8e8" stroke-width="1"/>
+  <text x="82" y="414.0" text-anchor="end" font-size="11" font-family="Arial,sans-serif" fill="#555">0.000</text>
+  <line x1="90" y1="339.0" x2="550" y2="339.0" stroke="#e8e8e8" stroke-width="1"/>
+  <text x="82" y="343.0" text-anchor="end" font-size="11" font-family="Arial,sans-serif" fill="#555">26.000</text>
+  <line x1="90" y1="268.0" x2="550" y2="268.0" stroke="#e8e8e8" stroke-width="1"/>
+  <text x="82" y="272.0" text-anchor="end" font-size="11" font-family="Arial,sans-serif" fill="#555">52.000</text>
+  <line x1="90" y1="197.0" x2="550" y2="197.0" stroke="#e8e8e8" stroke-width="1"/>
+  <text x="82" y="201.0" text-anchor="end" font-size="11" font-family="Arial,sans-serif" fill="#555">78.000</text>
+  <line x1="90" y1="126.0" x2="550" y2="126.0" stroke="#e8e8e8" stroke-width="1"/>
+  <text x="82" y="130.0" text-anchor="end" font-size="11" font-family="Arial,sans-serif" fill="#555">104.000</text>
+  <line x1="90" y1="55.0" x2="550" y2="55.0" stroke="#e8e8e8" stroke-width="1"/>
+  <text x="82" y="59.0" text-anchor="end" font-size="11" font-family="Arial,sans-serif" fill="#555">130.000</text>
+  <line x1="90.0" y1="410" x2="90.0" y2="416" stroke="#aaa" stroke-width="1"/>
+  <text x="90.0" y="432" text-anchor="middle" font-size="12" font-family="Arial,sans-serif" fill="#333">1</text>
+  <line x1="155.7" y1="410" x2="155.7" y2="416" stroke="#aaa" stroke-width="1"/>
+  <text x="155.7" y="432" text-anchor="middle" font-size="12" font-family="Arial,sans-serif" fill="#333">2</text>
+  <line x1="287.1" y1="410" x2="287.1" y2="416" stroke="#aaa" stroke-width="1"/>
+  <text x="287.1" y="432" text-anchor="middle" font-size="12" font-family="Arial,sans-serif" fill="#333">4</text>
+  <line x1="550.0" y1="410" x2="550.0" y2="416" stroke="#aaa" stroke-width="1"/>
+  <text x="550.0" y="432" text-anchor="middle" font-size="12" font-family="Arial,sans-serif" fill="#333">8</text>
+  <line x1="90" y1="55" x2="90" y2="410" stroke="#333" stroke-width="2"/>
+  <line x1="90" y1="410" x2="550" y2="410" stroke="#333" stroke-width="2"/>
+  <path d="M 90.0 154.9 L 155.7 350.0 L 287.1 382.4 L 550.0 395.7" fill="none" stroke="#1565C0" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="90.0" cy="154.9" r="5" fill="#1565C0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="155.7" cy="350.0" r="5" fill="#1565C0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="287.1" cy="382.4" r="5" fill="#1565C0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="550.0" cy="395.7" r="5" fill="#1565C0" stroke="#fff" stroke-width="1.5"/>
+  <path d="M 90.0 114.2 L 155.7 212.8 L 287.1 292.0 L 550.0 351.0" fill="none" stroke="#2E7D32" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="90.0" cy="114.2" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="155.7" cy="212.8" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="287.1" cy="292.0" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="550.0" cy="351.0" r="5" fill="#2E7D32" stroke="#fff" stroke-width="1.5"/>
+  <path d="M 90.0 136.9 L 155.7 136.9 L 287.1 136.9 L 550.0 136.9" fill="none" stroke="#999" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="90.0" cy="136.9" r="5" fill="#999" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="155.7" cy="136.9" r="5" fill="#999" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="287.1" cy="136.9" r="5" fill="#999" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="550.0" cy="136.9" r="5" fill="#999" stroke="#fff" stroke-width="1.5"/>
+  <rect x="566" y="79" width="18" height="4" fill="#1565C0"/>
+  <circle cx="575" cy="81" r="4" fill="#1565C0" stroke="#fff" stroke-width="1.2"/>
+  <text x="590" y="85" font-size="11" font-family="Arial,sans-serif" fill="#333">Thread Eff%</text>
+  <rect x="566" y="105" width="18" height="4" fill="#2E7D32"/>
+  <circle cx="575" cy="107" r="4" fill="#2E7D32" stroke="#fff" stroke-width="1.2"/>
+  <text x="590" y="111" font-size="11" font-family="Arial,sans-serif" fill="#333">Process Eff%</text>
+  <rect x="566" y="131" width="18" height="4" fill="#999"/>
+  <circle cx="575" cy="133" r="4" fill="#999" stroke="#fff" stroke-width="1.2"/>
+  <text x="590" y="137" font-size="11" font-family="Arial,sans-serif" fill="#333">Ideal 100%</text>
+  <text x="320.0" y="39" text-anchor="middle" font-size="14" font-weight="bold" font-family="Arial,sans-serif" fill="#111">Figure 3: Efficiency vs Threads/Processes</text>
+  <text x="320.0" y="468" text-anchor="middle" font-size="13" font-family="Arial,sans-serif" fill="#333">Number of Threads / Processes</text>
+  <text transform="rotate(-90)" x="-232.5" y="18.0" text-anchor="middle" font-size="13" font-family="Arial,sans-serif" fill="#333">Efficiency (%)</text>
+</svg>
